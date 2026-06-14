@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" role="img" aria-labelledby="title desc">
+<title id="title">Tempo horizontal full-color logo</title>
+<desc id="desc">Tempo symbol in blue and white with the Tempo wordmark in white.</desc>
+<defs>
+  <linearGradient id="tempoBlue" x1="0%" y1="20%" x2="100%" y2="80%">
+    <stop offset="0%" stop-color="#1746FF"/>
+    <stop offset="55%" stop-color="#0C54F7"/>
+    <stop offset="100%" stop-color="#0077FF"/>
+  </linearGradient>
+</defs>
+<g fill-rule="evenodd" clip-rule="evenodd">
+
+<path fill="url(#tempoBlue)" d="M 12 43 L 13 44 L 144 44 L 145 43 L 149 43 L 158 39 L 167 30 L 169 26 L 181 10 L 181 8 L 48 8 L 47 9 L 41 10 L 34 14 L 27 21 L 17 36 L 14 39 Z"/>
+<path fill="#F3F3F3" d="M 111 57 L 72 57 L 66 60 L 62 69 L 62 71 L 57 81 L 57 83 L 55 86 L 55 88 L 53 91 L 53 93 L 47 105 L 47 107 L 45 110 L 45 112 L 43 115 L 39 127 L 37 130 L 61 130 L 62 129 L 68 128 L 76 124 L 81 120 L 86 114 L 90 107 L 90 105 L 100 84 L 100 82 L 104 75 L 104 73 Z"/>
+<path fill="#F3F3F3" d="M 537 37 L 537 106 L 550 106 L 550 86 L 551 85 L 581 85 L 591 81 L 596 76 L 600 66 L 600 56 L 597 48 L 590 41 L 580 37 Z M 550 51 L 551 50 L 579 50 L 581 51 L 586 57 L 586 65 L 582 71 L 577 73 L 551 73 L 550 72 Z"/>
+<path fill="#F3F3F3" d="M 412 38 L 413 39 L 413 44 L 412 45 L 412 53 L 413 54 L 413 62 L 412 63 L 412 79 L 413 80 L 413 88 L 412 91 L 413 92 L 413 105 L 412 106 L 426 106 L 426 62 L 427 61 L 429 61 L 431 63 L 450 93 L 458 93 L 464 82 L 476 64 L 478 62 L 480 62 L 481 63 L 481 106 L 495 106 L 495 37 L 478 37 L 471 49 L 465 57 L 461 65 L 455 73 L 452 73 L 448 66 L 429 37 L 413 37 Z"/>
+<path fill="#F3F3F3" d="M 316 37 L 316 106 L 374 106 L 374 94 L 331 94 L 330 93 L 330 78 L 331 77 L 367 77 L 367 65 L 331 65 L 330 64 L 330 51 L 331 50 L 373 50 L 374 47 L 374 37 Z"/>
+<path fill="#F3F3F3" d="M 219 37 L 219 50 L 243 50 L 244 51 L 244 106 L 258 106 L 258 51 L 259 50 L 283 50 L 283 37 Z"/>
+<path fill="#F3F3F3" d="M 654 38 L 645 43 L 638 50 L 632 61 L 632 65 L 631 66 L 631 78 L 636 91 L 639 95 L 647 102 L 659 107 L 677 107 L 690 102 L 700 93 L 705 83 L 705 80 L 706 79 L 706 64 L 703 55 L 701 53 L 700 50 L 693 43 L 684 38 L 678 37 L 677 36 L 661 36 L 660 37 Z M 660 50 L 663 50 L 664 49 L 674 49 L 680 51 L 689 59 L 692 65 L 693 74 L 690 83 L 685 89 L 676 94 L 662 94 L 654 90 L 648 84 L 645 77 L 645 67 L 647 61 L 653 54 Z"/>
+</g></svg>
